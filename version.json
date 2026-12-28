@@ -1,7 +1,1 @@
-{
-  "apkUrl": "https://github.com/abozezo2007/arnoubati-pro/releases/download/v1.15/arnoubati-pro-1.15-release.apk",
-  "mandatory": false,
-  "notes": "الرئيسية الآن 3 أرقام كبيرة (إناث • خلفات • تسمين)، وصف التقارير أصبح مضغوطاً، وتذكير الولادة يظهر فور تجهيز العش، وحفظ تقرير TXT باختيار المكان.",
-  "versionCode": 16,
-  "versionName": "1.15"
-}
+{"apkUrl":"https://github.com/abozezo2007/arnoubati-pro/releases/download/v1.16/arnoubati-pro-1.16-release.apk","mandatory":false,"notes":"رقم الموبايل يقبل الآن أي رقم دولي، والطقس أصبح دولياً — اختر مدينتك في أي بلد من «مدينة أخرى (خارج مصر)».","versionCode":17,"versionName":"1.16"}
